@@ -1,18 +1,18 @@
 # **Api Gateway : **
-## **What is api-gateway: **
+## **What is api-gateway:**
 
 1. An API Gateway acts as a mediator between client applications and backend services in microservices architecture.
 2. It is a software layer that functions as a single endpoint for various APIs performing tasks such as request composition, routing, and protocol translation. 
 3.The API gateway controls requests and responses by managing the traffic of APIs while enforcing security policies.
 4.This simplifies API management by providing one central point of control which aids developers in focusing on building individual services rather than being encumbered by complex networks of APIs.
 
-## **Why we need api-gateway : **
+## **Why we need api-gateway :**
 
 1. An API gateway is a key component of any services-based architecture as it simplifies the management of the API ecosystem by making it more efficient, secure, and easy to use. Therefore, API gateways are beneficial for client-facing APIs, simplifying the API experience for users or scaling API approaches for optimal performance.
 2. By abstracting away the details of your individual API resources, an API gateway makes it easier to consolidate cross-cutting concerns, saving time and effort when you need to configure or implement changes to your API.
 3. Each API service would need to be individually configured without an API gateway to provide security, optimization, and other critical functions. 4. 4. This can be time-consuming and error-prone. Additionally, monitoring and logging activity without an API gateway can be challenging, as each microservice would have to be manually configured.
 
-## **Api gateway feature :** 
+## **Api gateway feature :**
 
 1. API Gateway technology offers a range of benefits such as efficient management of incoming requests that easily routes them to pertinent backend services. Moreover, it can automatically translate protocols so that clients can interact with the service effortlessly.
 2.API Traffic Management: Businesses can now simplify their complex backend systems to ensure seamless user experiences. An API gateway manages incoming requests and routes them based on key factors such as request path, headers, and query parameters, among others. It allows for efficient distribution of traffic and ensures proper load balancing among target endpoints.
