@@ -1,7 +1,7 @@
 # **Api Gateway : **
 ## **What is api-gateway: **
 
-1. An API Gateway acts as a mediator between client applications and [backend services in microservices](https://konghq.com/learning-center/api-gateway/why-microservices-need-api-gateway) architecture.
+1. An API Gateway acts as a mediator between client applications and backend services in microservices architecture.
 2. It is a software layer that functions as a single endpoint for various APIs performing tasks such as request composition, routing, and protocol translation. 
 3.The API gateway controls requests and responses by managing the traffic of APIs while enforcing security policies.
 4.This simplifies API management by providing one central point of control which aids developers in focusing on building individual services rather than being encumbered by complex networks of APIs.
