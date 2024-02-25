@@ -1,4 +1,4 @@
-# **Api Gateway : **
+# **Api Gateway :**
 ## **What is api-gateway:**
 
 1. An API Gateway acts as a mediator between client applications and backend services in microservices architecture.
